@@ -1,0 +1,1 @@
+*{box-sizing:border-box}html,body,#root{height:100%;margin:0}body{background:#dce1e4;font-family:system-ui,sans-serif}#root{display:flex;flex-direction:column;width:100%;max-width:440px;height:100dvh;margin:auto;background:#F7F5EF;box-shadow:0 0 32px #172b3a26;overflow:hidden}button,input{font:inherit} @media(max-width:440px){#root{box-shadow:none}}

@@ -1,0 +1,4 @@
+import React from 'react';
+import { Home, Camera, Layers, Tag, User, ArrowLeft, ChevronRight, Bell, Scan, Images, Info, Heart, Plus, MessageCircle, Trash2, Send, UserCircle, Clock, Settings, HelpCircle } from 'lucide-react';
+const icons = { home: Home, camera: Camera, albums: Layers, pricetag: Tag, person: User, 'arrow-back': ArrowLeft, 'chevron-forward': ChevronRight, notifications: Bell, scan: Scan, images: Images, 'information-circle': Info, heart: Heart, add: Plus, chatbubble: MessageCircle, trash: Trash2, send: Send, 'person-circle': UserCircle, time: Clock, settings: Settings, 'help-circle': HelpCircle };
+export default function Icon({ name, size = 24, color = 'currentColor' }) { const I = icons[name.replace(/-outline$/, '')] || Info; return <I size={size} color={color} strokeWidth={1.8}/>; }
