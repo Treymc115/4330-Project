@@ -18,8 +18,18 @@ npm.cmd install
 cd backend
 npm.cmd install
 
+## 4. Create the .env file in the backend
 
-## 4. Start the backend
+Paste this into the .env file:
+GEMINI_API_KEY=Your GEMINI KEY HERE
+GEMINI_MODEL=gemini-3.5-flash-lite
+GEMINI_FALLBACK_MODEL=gemini-3.6-flash
+COMPSAPI_KEY=YOUR COMPSAPI HERE
+
+For the Gemini Key go to https://aistudio.google.com/apps
+For COMPSAPI go here: https://compsapi.com
+
+## 5. Start the backend
 
 In the terminal run:
 
@@ -29,7 +39,7 @@ node server.js
 
 Leave this terminal running.
 
-## 5. Start the frontend
+## 6. Start the frontend
 
 Open a second terminal in VS Code. Make sure it is in the main TROVE folder, not the backend folder.
 
@@ -39,7 +49,7 @@ npm.cmd run web
 
 Leave this terminal running as well.
 
-## 6. Open TROVE
+## 7. Open TROVE
 
 Open your browser and go to http://localhost:5173/ on a PC.
 
